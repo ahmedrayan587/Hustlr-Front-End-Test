@@ -1,0 +1,75 @@
+  .product-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    margin: 20px;
+    padding: 20px 10px;
+  }
+  .product-card p{
+    width: 100%;
+    margin: 5px 10px;
+  }
+  .product-image {
+    width: 300px;
+    height: 300px;
+  }
+
+  .product-card .button {
+    --color: #00a97f;
+    padding: 0.8em 1.7em;
+    background-color: white;
+    border-radius: 0.3em;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.5s;
+    font-weight: 600;
+    font-size: 17px;
+    border: 1px solid #00a97f;
+    font-family: inherit;
+    text-transform: uppercase;
+    color: var(--color);
+    z-index: 1;
+    opacity: 1;
+    text-decoration: none;
+    margin: 10px;
+  }
+
+  .product-card .button::before,
+  .product-card .button::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    background-color: var(--color);
+    transition: 1s ease;
+  }
+
+  .product-card .button::before {
+    top: -1em;
+    left: -1em;
+  }
+
+  .product-card .button::after {
+    left: calc(100% + 1em);
+    top: calc(100% + 1em);
+  }
+
+  .product-card .button:hover::before,
+  .product-card .button:hover::after {
+    height: 410px;
+    width: 410px;
+  }
+
+  .product-card .button:hover {
+    color: white;
+  }
+
+  .product-card .button:active {
+    filter: brightness(0.8);
+  }
